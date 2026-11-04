@@ -16,8 +16,10 @@
 /* Шапка */
 .navbar {
  display: flex;
+ flex-wrap: wrap;
  justify-content: space-between;
  align-items: center;
+ gap: 12px;
  padding: 16px 0;
  border-bottom: 1px solid #eee;
 }
@@ -28,17 +30,24 @@
 }
 
 .nav-links a {
- margin: 0 12px;
+ display: inline-flex;
+ align-items: center;
+ min-height: 44px;
+ margin: 0 8px;
  text-decoration: none;
  color: #555;
 }
 
 .nav-actions {
  display: flex;
+ flex: 1 1 220px;
+ justify-content: flex-end;
  gap: 10px;
 }
 
 .search-input {
+ min-width: 0;
+ flex: 1;
  padding: 8px 12px;
  border: 1px solid #ccc;
  border-radius: 4px;
@@ -87,16 +96,28 @@
 /* Карточка книги */
 .book-main {
  display: flex;
+ align-items: flex-start;
  gap: 40px;
  margin: 32px 0;
 }
 
+.book-cover {
+ flex: 0 1 300px;
+ min-width: 0;
+}
+
 .book-cover img {
+ display: block;
+ width: 100%;
+ max-width: 300px;
+ height: auto;
  border-radius: 4px;
  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
 .book-info {
+ flex: 1;
+ min-width: 0;
  display: flex;
  flex-direction: column;
  gap: 8px;
@@ -142,7 +163,7 @@
 /* Сетка похожих книг */
 .related-grid {
  display: grid;
- grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+ grid-template-columns: repeat(auto-fill, minmax(min(160px, 100%), 1fr));
  gap: 20px;
 }
 
@@ -201,6 +222,7 @@
 }
 
 .subscribe-form input {
+ min-width: 0;
  padding: 8px 16px;
  border: 1px solid #ccc;
  border-radius: 20px;
@@ -209,7 +231,9 @@
 
 .footer-bottom {
  display: flex;
+ flex-wrap: wrap;
  justify-content: space-between;
+ gap: 12px;
  align-items: center;
  border-top: 1px solid rgba(0,0,0,0.1);
  padding-top: 16px;
@@ -222,3 +246,147 @@
  font-size: 0.85rem;
 }
 
+@media (max-width: 700px) {
+ .page-container {
+  padding-right: 20px;
+  padding-left: 20px;
+ }
+
+ .navbar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px 12px;
+ }
+
+ .logo {
+  min-width: 0;
+ }
+
+ .nav-links {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 8px;
+ }
+
+ .nav-links a {
+  margin: 0;
+ }
+
+ .nav-actions {
+  grid-column: 1 / -1;
+  width: 100%;
+ }
+
+ .search-input {
+  min-height: 44px;
+ }
+
+ .nav-actions .btn-primary {
+  min-height: 44px;
+ }
+
+ .genres-filter {
+  gap: 8px 16px;
+ }
+
+ .genre-item {
+  min-height: 40px;
+ }
+
+ .book-main {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 24px;
+  margin: 24px 0;
+ }
+
+ .book-cover {
+  flex-basis: auto;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+ }
+
+ .book-cover img {
+  width: min(100%, 280px);
+ }
+
+ .book-title {
+  font-size: clamp(1.6rem, 7vw, 2rem);
+  overflow-wrap: anywhere;
+ }
+
+ .related-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 16px;
+ }
+
+ .signup-banner {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 16px;
+  padding: 20px;
+ }
+
+ .signup-banner h2 {
+  overflow-wrap: anywhere;
+ }
+
+ .signup-banner .btn-primary,
+ .btn-add-cart {
+  min-height: 44px;
+ }
+
+ .footer {
+  padding: 24px 20px;
+ }
+
+ .subscribe-form {
+  flex-wrap: wrap;
+ }
+
+ .subscribe-form input {
+  flex: 1 1 180px;
+  width: auto;
+  min-height: 44px;
+ }
+
+ .subscribe-form .btn-primary {
+  min-height: 44px;
+ }
+
+ .footer-bottom {
+  align-items: flex-start;
+  gap: 12px;
+ }
+
+ .footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+ }
+
+ .footer-links a {
+  min-height: 40px;
+  display: inline-flex;
+  align-items: center;
+  margin: 0;
+ }
+}
+
+@media (max-width: 380px) {
+ .page-container {
+  padding-right: 12px;
+  padding-left: 12px;
+ }
+
+ .related-grid {
+  gap: 16px 10px;
+ }
+
+ .footer {
+  padding-right: 12px;
+  padding-left: 12px;
+ }
+}
