@@ -46,7 +46,7 @@ const relatedBooks = [
           <img src="67.js/67.img/1.jpg" alt="A promised land cover" />
         </div>
         <div className="book-info">
-          <h1 className="book-title">Тарас Шевченко</h1>
+          <h1 className="book-title">A Promised Land</h1>
           <p className="book-author">Barack Obama</p>
           <p className="book-meta">Autobiography / Political memoir</p>
           <p className="book-date">November 17, 2020</p>

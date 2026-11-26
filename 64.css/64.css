@@ -325,7 +325,7 @@ body {
 
   .search-bar input {
     width: 100%;
-    min-height: 42px;
+    min-height: 44px;
   }
 
   .nav-right {
@@ -373,7 +373,7 @@ body {
   .book-author { font-size: 12px; }
 
   .btn-add-cart {
-    min-height: 40px;
+    min-height: 44px;
     font-size: 13px;
   }
 
@@ -391,12 +391,12 @@ body {
   .newsletter-box input {
     flex: 1;
     min-width: 0;
-    min-height: 40px;
+    min-height: 44px;
     font-size: 13px;
   }
 
   .btn-subscribe {
-    min-height: 40px;
+    min-height: 44px;
     font-size: 12px;
   }
 
