@@ -7,17 +7,17 @@ const genres = [
 ];
 
 const relatedBooks = [
-  { id: 1, title: 'The Lean Startup', author: 'Eric Ries', image: 'https://via.placeholder.com/150x220' },
-  { id: 2, title: 'To Kill a Mockingbird', author: 'Harper Lee', image: 'https://via.placeholder.com/150x220' },
-  { id: 3, title: 'The $100 Startup', author: 'Chris Guillebeau', image: 'https://via.placeholder.com/150x220' },
-  { id: 4, title: 'Zero to One', author: 'Peter Thiel', image: 'https://via.placeholder.com/150x220' },
-  { id: 5, title: 'Unshakeable', author: 'Tony Robbins', image: 'https://via.placeholder.com/150x220' },
+  { id: 1, title: 'The Lean Startup', author: 'Eric Ries', image: '67.js/67.img/2.jpg' },
+  { id: 2, title: 'To Kill a Mockingbird', author: 'Harper Lee', image: '67.js/67.img/3.jpg' },
+  { id: 3, title: 'The $100 Startup', author: 'Chris Guillebeau', image: '67.js/67.img/4.jpg' },
+  { id: 4, title: 'Zero to One', author: 'Peter Thiel', image: '67.js/67.img/5.jpg' },
+  { id: 5, title: 'Unshakeable', author: 'Tony Robbins', image: '67.js/67.img/6.jpg' },
 ];
  function BookDetails() {
   return (
     <div className="page-container">
       {/* Шапка сайта */}
-      <header className="navbar">
+      <header className="navbar" id="home">
         <div className="logo">📚 Book Store</div>
         <nav className="nav-links">
           <a href="#home">Home</a>
@@ -25,7 +25,10 @@ const relatedBooks = [
           <a href="#store">Store</a>
         </nav>
         <div className="nav-actions">
-          <input type="text" placeholder="Search..." className="search-input" />
+          <label>
+            <span className="sr-only">Search for books</span>
+            <input type="search" placeholder="Search..." className="search-input" />
+          </label>
           <button className="btn-primary">Account</button>
         </div>
       </header>
@@ -41,12 +44,12 @@ const relatedBooks = [
       </div>
 
       {/* Основная карточка книги */}
-      <main className="book-main">
+      <main className="book-main" id="store">
         <div className="book-cover">
-          <img src="https://via.placeholder.com/250x380" alt="A promised land cover" />
+          <img src="67.js/67.img/1.jpg" alt="A Promised Land book cover by Barack Obama" width="300" height="450" />
         </div>
         <div className="book-info">
-          <h1 className="book-title">A promised land</h1>
+          <h1 className="book-title">A Promised Land</h1>
           <p className="book-author">Barack Obama</p>
           <p className="book-meta">Autobiography / Political memoir</p>
           <p className="book-date">November 17, 2020</p>
@@ -59,7 +62,7 @@ const relatedBooks = [
 
       {/* Описание книги */}
       <section className="section">
-        <h3>Book Description</h3>
+        <h2>Book Description</h2>
         <p className="description-text">
           A Promised Land is a memoir by Barack Obama, the 44th President of the United States from 2009 to 2017. 
           Published on November 17, 2020, it is the first of a planned two-volume series.
@@ -68,11 +71,11 @@ const relatedBooks = [
 
       {/* Рекомендации */}
       <section className="section">
-        <h3>Most Relevant</h3>
+        <h2>Most Relevant</h2>
         <div className="related-grid">
           {relatedBooks.map((book) => (
             <div key={book.id} className="related-card">
-              <img src={book.image} alt={book.title} />
+              <img src={book.image} alt={`Cover of ${book.title}`} width="150" height="220" loading="lazy" />
               <h4>{book.title}</h4>
               <p>{book.author}</p>
               <button className="btn-primary btn-sm">Add to Cart</button>
