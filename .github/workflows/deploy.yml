@@ -29,10 +29,25 @@ jobs:
         with:
           enablement: true
 
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: 68.html/package-lock.json
+
+      - name: Install dependencies
+        working-directory: 68.html
+        run: npm ci
+
+      - name: Build Vite project
+        working-directory: 68.html
+        run: npm run build
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: '.'
+          path: '68.html/dist'
 
       - name: Deploy to GitHub Pages
         id: deployment
