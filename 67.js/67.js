@@ -27,9 +27,9 @@ const relatedBooks = [
         <div className="nav-actions">
           <label>
             <span className="sr-only">Search for books</span>
-            <input type="search" placeholder="Search..." className="search-input" />
+            <input type="search" name="q" aria-label="Search for books" placeholder="Search..." className="search-input" />
           </label>
-          <button className="btn-primary">Account</button>
+          <button type="button" className="btn-primary">Account</button>
         </div>
       </header>
 
@@ -56,7 +56,7 @@ const relatedBooks = [
           <p className="book-price">Price: <strong>Rs. 2500</strong></p>
           <p className="book-status">Status: <span className="status-available">Available</span></p>
           
-          <button className="btn-primary btn-add-cart">Add to Cart</button>
+          <button type="button" className="btn-primary btn-add-cart">Add to Cart</button>
         </div>
       </main>
 
@@ -76,9 +76,9 @@ const relatedBooks = [
           {relatedBooks.map((book) => (
             <div key={book.id} className="related-card">
               <img src={book.image} alt={`Cover of ${book.title}`} width="150" height="220" loading="lazy" />
-              <h4>{book.title}</h4>
+              <h3>{book.title}</h3>
               <p>{book.author}</p>
-              <button className="btn-primary btn-sm">Add to Cart</button>
+              <button type="button" className="btn-primary btn-sm">Add to Cart</button>
             </div>
           ))}
         </div>
@@ -87,7 +87,7 @@ const relatedBooks = [
       {/* Секция регистрации */}
       <section className="signup-banner">
         <h2>Sign Up For Our new collection</h2>
-        <button className="btn-primary">Sign up</button>
+        <button type="button" className="btn-primary">Sign up</button>
       </section>
 
       {/* Подвал с подпиской */}
@@ -95,8 +95,8 @@ const relatedBooks = [
         <div className="subscribe-box">
           <h3>Subscribe to our offers</h3>
           <div className="subscribe-form">
-            <input type="email" placeholder="Enter your email" />
-            <button className="btn-primary">Subscribe</button>
+            <input type="email" name="email" aria-label="Email address" placeholder="Enter your email" />
+            <button type="submit" className="btn-primary">Subscribe</button>
           </div>
         </div>
 
