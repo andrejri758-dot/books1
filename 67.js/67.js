@@ -17,7 +17,7 @@ const relatedBooks = [
   return (
     <div className="page-container">
       {/* Шапка сайта */}
-      <header className="navbar">
+      <header className="navbar" id="home">
         <div className="logo">📚 Book Store</div>
         <nav className="nav-links">
           <a href="#home">Home</a>
@@ -25,8 +25,11 @@ const relatedBooks = [
           <a href="#store">Store</a>
         </nav>
         <div className="nav-actions">
-          <input type="text" placeholder="Search..." className="search-input" />
-          <button className="btn-primary">Account</button>
+          <label>
+            <span className="sr-only">Search for books</span>
+            <input type="search" name="q" aria-label="Search for books" placeholder="Search..." className="search-input" />
+          </label>
+          <button type="button" className="btn-primary">Account</button>
         </div>
       </header>
 
@@ -41,9 +44,9 @@ const relatedBooks = [
       </div>
 
       {/* Основная карточка книги */}
-      <main className="book-main">
+      <main className="book-main" id="store">
         <div className="book-cover">
-          <img src="67.js/67.img/1.jpg" alt="A promised land cover" />
+          <img src="67.js/67.img/1.jpg" alt="A Promised Land book cover by Barack Obama" width="300" height="450" />
         </div>
         <div className="book-info">
           <h1 className="book-title">A Promised Land</h1>
@@ -53,13 +56,13 @@ const relatedBooks = [
           <p className="book-price">Price: <strong>Rs. 2500</strong></p>
           <p className="book-status">Status: <span className="status-available">Available</span></p>
           
-          <button className="btn-primary btn-add-cart">Add to Cart</button>
+          <button type="button" className="btn-primary btn-add-cart">Add to Cart</button>
         </div>
       </main>
 
       {/* Описание книги */}
       <section className="section">
-        <h3>Book Description</h3>
+        <h2>Book Description</h2>
         <p className="description-text">
           A Promised Land is a memoir by Barack Obama, the 44th President of the United States from 2009 to 2017. 
           Published on November 17, 2020, it is the first of a planned two-volume series.
@@ -68,14 +71,14 @@ const relatedBooks = [
 
       {/* Рекомендации */}
       <section className="section">
-        <h3>Most Relevant</h3>
+        <h2>Most Relevant</h2>
         <div className="related-grid">
           {relatedBooks.map((book) => (
             <div key={book.id} className="related-card">
-              <img src={book.image} alt={book.title} />
-              <h4>{book.title}</h4>
+              <img src={book.image} alt={`Cover of ${book.title}`} width="150" height="220" loading="lazy" />
+              <h3>{book.title}</h3>
               <p>{book.author}</p>
-              <button className="btn-primary btn-sm">Add to Cart</button>
+              <button type="button" className="btn-primary btn-sm">Add to Cart</button>
             </div>
           ))}
         </div>
@@ -84,7 +87,7 @@ const relatedBooks = [
       {/* Секция регистрации */}
       <section className="signup-banner">
         <h2>Sign Up For Our new collection</h2>
-        <button className="btn-primary">Sign up</button>
+        <button type="button" className="btn-primary">Sign up</button>
       </section>
 
       {/* Подвал с подпиской */}
@@ -92,8 +95,8 @@ const relatedBooks = [
         <div className="subscribe-box">
           <h3>Subscribe to our offers</h3>
           <div className="subscribe-form">
-            <input type="email" placeholder="Enter your email" />
-            <button className="btn-primary">Subscribe</button>
+            <input type="email" name="email" aria-label="Email address" placeholder="Enter your email" />
+            <button type="submit" className="btn-primary">Subscribe</button>
           </div>
         </div>
 

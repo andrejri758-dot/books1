@@ -1,17 +1,17 @@
-# Book Haven
+# Book Store
 
-Book Haven is a responsive book discovery page published with GitHub Pages from the `64-site` branch.
+The `67-site` branch contains a book details page built with React.
 
 ## Project structure
 
-- `index.html` is the GitHub Pages entry point; `64.html` and `67.html` are additional pages.
-- `64.ls/64.js` renders the book collection.
-- `67.js/67.js` renders the featured book page.
-- `64.css/64.css` styles the page and its responsive layout.
-- `67.css/67.css` styles the featured book page.
-- `robots.txt` gives crawlers basic site-wide instructions, and `sitemap.xml` lists the homepage and featured book page.
-- `index.html` and `67.html` include page-specific search and social sharing metadata and canonical URLs.
+- `index.html` is the GitHub Pages entry point. It loads React, Babel, and the page script.
+- `67.html` is the original entry page for the 67-site.
+- `67.js/67.js` renders the book details and related books.
+- `67.css/67.css` styles the page and its responsive layout.
+- `.github/workflows/deploy.yml` publishes the site with GitHub Pages.
+
+The `64.css/` and `64.js/` files are preserved from the original site branch and are not used by this page.
 
 ## Publishing with GitHub Pages
 
-GitHub Pages publishes the `64-site` branch. Push changes to that branch to update the site.
+The workflow deploys when changes are pushed to the `67-site` branch. In the repository settings, select **GitHub Actions** as the GitHub Pages publishing source.

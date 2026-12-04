@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - 64-site
+      - 67-site
   workflow_dispatch:
 
 permissions:
