@@ -16,12 +16,13 @@ const relatedBooks = [
  function BookDetails() {
   return (
     <div className="page-container">
+      <a className="skip-link" href="#store">Skip to book details</a>
       {/* Шапка сайта */}
       <header className="navbar" id="home">
-        <div className="logo">📚 Book Store</div>
+        <a className="logo" href="index.html" aria-label="Book Store homepage">📚 Book Store</a>
         <nav className="nav-links">
-          <a href="#home">Home</a>
-          <a href="#about">About</a>
+          <a href="index.html">Home</a>
+          <a href="#book-description">About</a>
           <a href="#store">Store</a>
         </nav>
         <div className="nav-actions">
@@ -46,7 +47,7 @@ const relatedBooks = [
       {/* Основная карточка книги */}
       <main className="book-main" id="store">
         <div className="book-cover">
-          <img src="67.js/67.img/1.jpg" alt="A Promised Land book cover by Barack Obama" width="300" height="450" />
+          <img src="67.js/67.img/1.jpg" alt="A Promised Land book cover by Barack Obama" width="300" height="450" fetchPriority="high" />
         </div>
         <div className="book-info">
           <h1 className="book-title">A Promised Land</h1>
@@ -61,7 +62,7 @@ const relatedBooks = [
       </main>
 
       {/* Описание книги */}
-      <section className="section">
+      <section className="section" id="book-description">
         <h2>Book Description</h2>
         <p className="description-text">
           A Promised Land is a memoir by Barack Obama, the 44th President of the United States from 2009 to 2017. 
@@ -101,12 +102,12 @@ const relatedBooks = [
         </div>
 
         <div className="footer-bottom">
-          <div className="logo">📚 Book Store</div>
+          <a className="logo" href="index.html" aria-label="Book Store homepage">📚 Book Store</a>
           <div className="footer-links">
-            <a href="#about">About Us</a>
-            <a href="#policy">Privacy Policy</a>
-            <a href="#terms">Terms & Conditions</a>
-            <a href="#contact">Contact</a>
+            <a href="#home">About Us</a>
+            <a href="index.html">Book Store</a>
+            <a href="#store">Featured Book</a>
+            <a href="#home">Contact</a>
           </div>
         </div>
       </footer>

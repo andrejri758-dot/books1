@@ -20,12 +20,14 @@
     <meta property="og:description" content="Explore popular books, prices and recommendations at Book Store.">
     <meta property="og:url" content="https://andrejri758-dot.github.io/books1/">
     <meta property="og:image" content="https://andrejri758-dot.github.io/books1/67.js/67.img/1.jpg">
+    <meta property="og:image:alt" content="A Promised Land book cover">
     <meta property="og:site_name" content="Book Store">
 
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Book Store - Books and Recommendations">
     <meta name="twitter:description" content="Explore popular books, prices and recommendations at Book Store.">
     <meta name="twitter:image" content="https://andrejri758-dot.github.io/books1/67.js/67.img/1.jpg">
+    <meta name="twitter:image:alt" content="A Promised Land book cover">
 
     <script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
     <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
@@ -33,10 +35,17 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "WebSite",
+      "@type": ["WebSite", "BookStore"],
+      "@id": "https://andrejri758-dot.github.io/books1/#website",
       "name": "Book Store",
       "url": "https://andrejri758-dot.github.io/books1/",
-      "description": "A book storefront featuring A Promised Land and related recommendations."
+      "description": "A book storefront featuring A Promised Land and related recommendations.",
+      "inLanguage": "en",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://andrejri758-dot.github.io/books1/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
     }
     </script>
 </head>
