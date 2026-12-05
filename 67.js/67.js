@@ -64,8 +64,9 @@ const relatedBooks = [
       <section className="section" id="about">
         <h2>Book Description</h2>
         <p className="description-text">
-          A Promised Land is a memoir by Barack Obama, the 44th President of the United States from 2009 to 2017. 
-          Published on November 17, 2020, it is the first of a planned two-volume series.
+          A Promised Land is Barack Obama's memoir of his political journey and his first term as the 44th President
+          of the United States. Published on November 17, 2020, this first volume covers his campaign, the financial
+          crisis, health care reform and major decisions of his early administration.
         </p>
       </section>
 
