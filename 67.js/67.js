@@ -18,7 +18,7 @@ const relatedBooks = [
     <div className="page-container">
       {/* Шапка сайта */}
       <header className="navbar" id="home">
-        <div className="logo">📚 Book Store</div>
+        <div className="logo"><a href="index.html" aria-label="Book Store home">📚 Book Store</a></div>
         <nav className="nav-links">
           <a href="#home">Home</a>
           <a href="#about">About</a>
@@ -52,7 +52,7 @@ const relatedBooks = [
           <h1 className="book-title">A Promised Land</h1>
           <p className="book-author">Barack Obama</p>
           <p className="book-meta">Autobiography / Political memoir</p>
-          <p className="book-date">November 17, 2020</p>
+          <p className="book-date"><time dateTime="2020-11-17">November 17, 2020</time></p>
           <p className="book-price">Price: <strong>Rs. 2500</strong></p>
           <p className="book-status">Status: <span className="status-available">Available</span></p>
           
@@ -61,7 +61,7 @@ const relatedBooks = [
       </main>
 
       {/* Описание книги */}
-      <section className="section">
+      <section className="section" id="about">
         <h2>Book Description</h2>
         <p className="description-text">
           A Promised Land is a memoir by Barack Obama, the 44th President of the United States from 2009 to 2017. 
@@ -101,12 +101,11 @@ const relatedBooks = [
         </div>
 
         <div className="footer-bottom">
-          <div className="logo">📚 Book Store</div>
+          <div className="logo"><a href="index.html" aria-label="Book Store home">📚 Book Store</a></div>
           <div className="footer-links">
             <a href="#about">About Us</a>
-            <a href="#policy">Privacy Policy</a>
-            <a href="#terms">Terms & Conditions</a>
-            <a href="#contact">Contact</a>
+            <a href="index.html">Browse Books</a>
+            <a href="sitemap.xml">Sitemap</a>
           </div>
         </div>
       </footer>
