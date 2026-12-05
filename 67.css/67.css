@@ -13,11 +13,15 @@ body {
  min-width: 320px;
  overflow-x: hidden;
   -webkit-text-size-adjust: 100%;
+ min-height: 100vh;
+ min-height: 100dvh;
+ overscroll-behavior-y: none;
 }
 
 img {
  display: block;
  max-width: 100%;
+ object-fit: cover;
 }
 
 button,
@@ -295,6 +299,7 @@ input:focus-visible {
  .page-container {
   padding-left: max(12px, env(safe-area-inset-left));
   padding-right: max(12px, env(safe-area-inset-right));
+   padding-bottom: env(safe-area-inset-bottom);
  }
 
  .navbar,
@@ -304,6 +309,16 @@ input:focus-visible {
   align-items: flex-start;
   gap: 16px;
  }
+
+  .navbar {
+   position: relative;
+  }
+
+  .logo {
+   min-height: 44px;
+   display: flex;
+   align-items: center;
+  }
 
  .nav-links,
  .nav-actions,
@@ -351,6 +366,7 @@ input:focus-visible {
   width: 100%;
   max-width: 300px;
   height: auto;
+  aspect-ratio: 2 / 3;
  }
 
  .book-title {
@@ -388,6 +404,11 @@ input:focus-visible {
 
  .related-card {
   min-width: 0;
+ }
+
+ .related-card img {
+  aspect-ratio: 150 / 220;
+  object-fit: cover;
  }
 
  .related-card h3 {
