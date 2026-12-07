@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://andrejri758-dot.github.io/books1/sitemap.xml
