@@ -200,6 +200,7 @@ input {
 .related-card h3 {
  font-size: 0.95rem;
  margin-bottom: 4px;
+ overflow-wrap: anywhere;
 }
 
 .related-card p {
@@ -376,10 +377,6 @@ input:focus-visible {
   min-width: 0;
  }
 
- .related-card h4 {
-  overflow-wrap: anywhere;
- }
-
  .section {
   margin: 28px 0;
  }
@@ -445,13 +442,12 @@ input:focus-visible {
  }
 
  .related-grid {
-  grid-template-columns: 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
  }
 
  .related-card {
   width: 100%;
-  max-width: 260px;
-  margin: 0 auto;
+  min-width: 0;
  }
 
  .section {
@@ -465,6 +461,17 @@ input:focus-visible {
 
  .genre-item {
   font-size: 0.82rem;
+ }
+}
+
+@media (max-width: 340px) {
+ .related-grid {
+  grid-template-columns: 1fr;
+ }
+
+ .related-card {
+  max-width: 260px;
+  margin: 0 auto;
  }
 }
 
