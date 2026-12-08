@@ -50,9 +50,9 @@ const relatedBooks = [
           <img src="67.js/67.img/1.jpg" alt="A Promised Land book cover by Barack Obama" width="300" height="450" fetchPriority="high" />
         </div>
         <div className="book-info">
-          <h1 className="book-title">A Promised Land</h1>
+          <h1 className="book-title">A Promised Land by Barack Obama</h1>
           <p className="book-author">Barack Obama</p>
-          <p className="book-meta">Autobiography / Political memoir</p>
+          <p className="book-meta">Political memoir</p>
           <p className="book-date">November 17, 2020</p>
           <p className="book-price">Price: <strong>Rs. 2500</strong></p>
           <p className="book-status">Status: <span className="status-available">Available</span></p>
@@ -87,7 +87,7 @@ const relatedBooks = [
 
       {/* Секция регистрации */}
       <section className="signup-banner">
-        <h2>Sign Up For Our new collection</h2>
+        <h2>Sign Up for Our New Collection</h2>
         <button type="button" className="btn-primary">Sign up</button>
       </section>
 
