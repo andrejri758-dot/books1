@@ -483,5 +483,39 @@ input:focus-visible {
   max-width: 260px;
   margin: 0 auto;
  }
+
+ .navbar {
+  padding-right: 0;
+  padding-left: 0;
+ }
+
+ .nav-links {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  text-align: center;
+ }
+
+ .nav-links a {
+  justify-content: center;
+  min-width: 0;
+ }
+
+ .genres-filter {
+  grid-template-columns: 1fr;
+ }
+}
+
+@media (prefers-reduced-motion: reduce) {
+ html {
+  scroll-behavior: auto;
+ }
+
+ *,
+ *::before,
+ *::after {
+  transition-duration: 0.01ms !important;
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+ }
 }
 
