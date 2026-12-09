@@ -7,8 +7,12 @@
     <meta name="description" content="Explore A Promised Land by Barack Obama at Book Store. View the memoir description, November 17, 2020 publication date, price Rs. 2500 and book recommendations.">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="author" content="Book Store">
     <meta name="theme-color" content="#d9531e">
     <link rel="canonical" href="https://andrejri758-dot.github.io/books1/">
+    <link rel="alternate" hreflang="en" href="https://andrejri758-dot.github.io/books1/">
+    <link rel="alternate" hreflang="x-default" href="https://andrejri758-dot.github.io/books1/">
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="https://andrejri758-dot.github.io/books1/sitemap.xml">
     <link rel="icon" href="67.js/67.img/favicon.ico" type="image/x-icon">
     <link rel="preload" href="67.js/67.img/1.jpg" as="image">
     <link rel="preconnect" href="https://unpkg.com" crossorigin>
@@ -40,21 +44,40 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": ["WebSite", "BookStore"],
-      "@id": "https://andrejri758-dot.github.io/books1/#website",
-      "name": "Book Store",
-      "url": "https://andrejri758-dot.github.io/books1/",
-      "description": "A book storefront featuring A Promised Land by Barack Obama and related recommendations.",
-      "inLanguage": "en",
-      "mainEntity": {
-        "@type": "Book",
-        "name": "A Promised Land",
-        "author": {
-          "@type": "Person",
-          "name": "Barack Obama"
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://andrejri758-dot.github.io/books1/#organization",
+          "name": "Book Store",
+          "url": "https://andrejri758-dot.github.io/books1/"
         },
-        "url": "https://andrejri758-dot.github.io/books1/67.html"
-      }
+        {
+          "@type": "WebSite",
+          "@id": "https://andrejri758-dot.github.io/books1/#website",
+          "name": "Book Store",
+          "url": "https://andrejri758-dot.github.io/books1/",
+          "description": "A book storefront featuring A Promised Land by Barack Obama and related recommendations.",
+          "inLanguage": "en",
+          "publisher": {
+            "@id": "https://andrejri758-dot.github.io/books1/#organization"
+          }
+        },
+        {
+          "@type": "BookStore",
+          "@id": "https://andrejri758-dot.github.io/books1/#bookstore",
+          "name": "Book Store",
+          "url": "https://andrejri758-dot.github.io/books1/",
+          "mainEntity": {
+            "@type": "Book",
+            "name": "A Promised Land",
+            "author": {
+              "@type": "Person",
+              "name": "Barack Obama"
+            },
+            "url": "https://andrejri758-dot.github.io/books1/67.html"
+          }
+        }
+      ]
     }
     </script>
 </head>

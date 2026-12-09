@@ -45,6 +45,11 @@ const relatedBooks = [
       </div>
 
       {/* Основная карточка книги */}
+      <nav className="breadcrumbs" aria-label="Breadcrumb">
+        <a href="index.html">Book Store</a>
+        <span aria-hidden="true"> / </span>
+        <span aria-current="page">A Promised Land</span>
+      </nav>
       <main className="book-main" id="store">
         <div className="book-cover">
           <img src="67.js/67.img/1.jpg" alt="A Promised Land book cover by Barack Obama" width="300" height="450" fetchPriority="high" />

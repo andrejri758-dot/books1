@@ -127,6 +127,16 @@ input {
  margin: 32px 0;
 }
 
+.breadcrumbs {
+ margin-top: 24px;
+ color: #777;
+ font-size: 0.9rem;
+}
+
+.breadcrumbs a {
+ color: #555;
+}
+
 .book-cover img {
  border-radius: 4px;
  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
