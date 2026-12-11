@@ -25,8 +25,11 @@ const relatedBooks = [
           <a href="#store">Store</a>
         </nav>
         <div className="nav-actions">
-          <input type="text" placeholder="Search..." className="search-input" />
-          <button className="btn-primary">Account</button>
+          <label>
+            <span className="visually-hidden">Search books</span>
+            <input type="search" placeholder="Search..." className="search-input" aria-label="Search books" />
+          </label>
+          <button type="button" className="btn-primary" aria-label="Open account">Account</button>
         </div>
       </header>
 
@@ -43,7 +46,7 @@ const relatedBooks = [
       {/* Основная карточка книги */}
       <main className="book-main">
         <div className="book-cover">
-          <img src="https://via.placeholder.com/250x380" alt="A promised land cover" />
+          <img src="https://via.placeholder.com/250x380" alt="A Promised Land book cover by Barack Obama" width="250" height="380" />
         </div>
         <div className="book-info">
           <h1 className="book-title">A promised land</h1>
