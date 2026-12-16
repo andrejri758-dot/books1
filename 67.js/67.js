@@ -49,7 +49,7 @@ const relatedBooks = [
           <img src="https://via.placeholder.com/250x380" alt="A Promised Land book cover by Barack Obama" width="250" height="380" />
         </div>
         <div className="book-info">
-          <h1 className="book-title">A promised land</h1>
+          <h1 className="book-title">A Promised Land by Barack Obama</h1>
           <p className="book-author">Barack Obama</p>
           <p className="book-meta">Autobiography / Political memoir</p>
           <p className="book-date">November 17, 2020</p>
@@ -62,7 +62,7 @@ const relatedBooks = [
 
       {/* Описание книги */}
       <section className="section">
-        <h3>Book Description</h3>
+        <h2>Book Description</h2>
         <p className="description-text">
           A Promised Land is a memoir by Barack Obama, the 44th President of the United States from 2009 to 2017. 
           Published on November 17, 2020, it is the first of a planned two-volume series.
@@ -71,7 +71,7 @@ const relatedBooks = [
 
       {/* Рекомендации */}
       <section className="section">
-        <h3>Most Relevant</h3>
+        <h2>Most Relevant</h2>
         <div className="related-grid">
           {relatedBooks.map((book) => (
             <div key={book.id} className="related-card">
