@@ -27,10 +27,26 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "Book Store",
-      "url": "https://andrejri758-dot.github.io/books1/",
-      "inLanguage": "en"
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://andrejri758-dot.github.io/books1/#website",
+          "name": "Book Store",
+          "url": "https://andrejri758-dot.github.io/books1/",
+          "inLanguage": "en"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://andrejri758-dot.github.io/books1/#webpage",
+          "url": "https://andrejri758-dot.github.io/books1/",
+          "name": "Book Store - Books, Memoirs and New Collections",
+          "description": "Explore books, memoirs and new collections at Book Store. Start with A Promised Land by Barack Obama and discover related titles.",
+          "inLanguage": "en",
+          "isPartOf": {
+            "@id": "https://andrejri758-dot.github.io/books1/#website"
+          }
+        }
+      ]
     }
     </script>
 </head>
